@@ -12,7 +12,9 @@ We're using GitHub both for the code that runs the site and as a place to discus
 * ['Discuss' page](https://github.com/thinkoutloudclub/badge-course/issues/30)
 * [Misc.](https://github.com/thinkoutloudclub/badge-course/issues/31)
 
-You'll need a free [GitHub](http://github.com) account to comment.
+There's also a discussion about what badges we should issue in [this thread](https://github.com/thinkoutloudclub/badge-course/issues/34).
+
+Note that you'll need a free [GitHub](http://github.com) account to comment.
 
 Thanks!
 
