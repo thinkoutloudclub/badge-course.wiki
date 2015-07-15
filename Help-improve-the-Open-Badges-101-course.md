@@ -11,3 +11,5 @@ Thanks!
 <img src="https://pbs.twimg.com/profile_images/596578671835684864/F4jBfz4Y.jpg" alt="Doug Belshaw" width="100px">&nbsp;&nbsp;&nbsp;<img src="https://pbs.twimg.com/profile_images/552089427694997506/tdGDOw4_.jpeg" alt="Bryan Mathers" width="100px">
 
 [Doug Belshaw](http://twitter.com/dajbelshaw) & [Bryan Mathers](http://twitter.com/BryanMMathers)
+
+*PS The short URL for this page is http://bit.ly/OB101-build*
